@@ -1,8 +1,5 @@
 # 🛰️ Yer-İzi CBS Backend
 
-> *“İnsan bu dünyaya ilim ve dua vasıtasıyla tekemmül etmek için gelmiştir.”*  
-> — **Bediüzzaman Said Nursî**
-
 <p align="center">
   <img src="assets/banner.png" alt="Yer-Izi CBS Backend Banner" width="100%">
 </p>
